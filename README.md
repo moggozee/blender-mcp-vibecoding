@@ -120,6 +120,13 @@ autopilot/      todays_scene.py, run_daily.sh / .ps1, launchd · 작업 스케�
 
 Then `python tools/get_scene.py golden-hour-villa` and follow [tutorials/00_golden-hour-villa](tutorials/00_golden-hour-villa/). Each tutorial README has an English summary at the end; English prompts are in `prompts/*.en.txt`.
 
+## CONNECT AI LAB · ELDO & 14 AI 직원
+
+이 레포와 함께 1인 자율 기업을 운영하는 오픈소스 생태계입니다.
+
+- **[ELDO 브라우저 (`eldobrowser.com`)](https://eldobrowser.com)**: AI 직원이 일하는 무료 브라우저(macOS 공증 · Windows). 로그인은 한 번, 실행은 AI 직원이 맡고 인증과 결제는 대표님께 넘겨요.
+- **[`wonseokjung/eldo`](https://github.com/wonseokjung/eldo)**: 14명의 오픈소스 AI 직원(자율 회사 본사 · 개발 · 세무회계 · 마케터 · 글쓰기 · 사업 분석 · 이미지 · 발표 자료 · 3D 웹 · 모션그래픽 · 영상 편집 · XR · 상품 사진 · 번역) 통합 허브 (`npx github:wonseokjung/eldo`).
+
 ## License · Credits
 
 - Code and prompts: [MIT](LICENSE)
