@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://wonseokjung.github.io/blender-mcp-vibecoding/"><img src="https://img.shields.io/badge/Live%20Page-Showcase-D6892A?style=flat-square" alt="Live Showcase Page"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-111111?style=flat-square" alt="MIT"></a>
   <img src="https://img.shields.io/badge/Blender-5.2-111111?style=flat-square" alt="Blender 5.2">
   <a href="https://www.youtube.com/@CONNECT-AI-LAB"><img src="https://img.shields.io/badge/YouTube-CONNECT%20AI%20LAB-111111?style=flat-square" alt="YouTube CONNECT AI LAB"></a>
