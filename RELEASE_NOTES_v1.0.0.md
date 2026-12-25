@@ -1,6 +1,6 @@
 # Release v1.0.0
 
-First public set: one hero scene for the daily autopilot and five practice scenes. Every scene is a separate Release asset (each under 2 GB). Download with `python tools/get_scene.py <id>`; it checks the sha256 below.
+First public set: one hero scene for the daily autopilot and five practice scenes. Every scene is a separate Release asset (each under 2 GB). Download with `uv run tools/get_scene.py <id>`; it checks the sha256 below.
 
 | Asset | Scene | Level | Size | sha256 |
 |---|---|---|---|---|

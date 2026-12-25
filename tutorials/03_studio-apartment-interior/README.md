@@ -11,7 +11,7 @@
 ## 받기 · 열기
 
 ```bash
-python tools/get_scene.py studio-apartment-interior
+uv run tools/get_scene.py studio-apartment-interior
 ```
 
 ## 실습 프롬프트

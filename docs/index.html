@@ -109,7 +109,7 @@ html[lang="en"] p[data-en],html[lang="en"] div[data-en]{display:block}
 
   <div class="cmds">
     <div class="cmd"><span><i>$</i> uvx mcp-for-blender setup</span><button data-copy="uvx mcp-for-blender setup">Copy</button></div>
-    <div class="cmd"><span><i>$</i> python tools/get_scene.py golden-hour-villa</span><button data-copy="python tools/get_scene.py golden-hour-villa">Copy</button></div>
+    <div class="cmd"><span><i>$</i> uv run tools/get_scene.py golden-hour-villa</span><button data-copy="uv run tools/get_scene.py golden-hour-villa">Copy</button></div>
   </div>
 </section>
 
@@ -194,7 +194,7 @@ html[lang="en"] p[data-en],html[lang="en"] div[data-en]{display:block}
   <div class="steps">
     <div><b>01</b><h4><span data-ko>블렌더 설치 (무료)</span><span data-en>Install Blender (free)</span></h4><p data-ko><a href="https://www.blender.org/download/">blender.org</a>에서 블렌더 5.2 이상을 설치합니다.</p><p data-en>Download Blender 5.2+ from <a href="https://www.blender.org/download/">blender.org</a>.</p></div>
     <div><b>02</b><h4><span data-ko>uv + MCP 한 줄 연결</span><span data-en>One-line MCP setup</span></h4><p data-ko><code>brew install uv</code> (Windows: <code>winget install --id=astral-sh.uv -e</code>) 후 <code>uvx mcp-for-blender setup</code> 실행.</p><p data-en>Install <code>uv</code>, then run <code>uvx mcp-for-blender setup</code> to wire your AI app and Blender add-on with automatic <code>.bak</code> backups.</p></div>
-    <div><b>03</b><h4><span data-ko>연결 확인 후 장면 열기</span><span data-en>Verify port 9876 &amp; open scene</span></h4><p data-ko>AI 앱을 재시작하고 블렌더 N키 → MCP 탭에서 <code>Connected on port 9876</code> 확인 후 <code>get_scene.py</code>로 장면 받기.</p><p data-en>Restart your AI app, press N in Blender to check <code>Connected on port 9876</code>, then run <code>python tools/get_scene.py golden-hour-villa</code>.</p></div>
+    <div><b>03</b><h4><span data-ko>연결 확인 후 장면 열기</span><span data-en>Verify port 9876 &amp; open scene</span></h4><p data-ko>AI 앱을 재시작하고 블렌더 N키 → MCP 탭에서 <code>Connected on port 9876</code> 확인 후 <code>get_scene.py</code>로 장면 받기.</p><p data-en>Restart your AI app, press N in Blender to check <code>Connected on port 9876</code>, then run <code>uv run tools/get_scene.py golden-hour-villa</code>.</p></div>
   </div>
 </section>
 

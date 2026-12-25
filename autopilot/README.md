@@ -20,7 +20,7 @@
 
 ## 순서
 
-1. 모델 받기: `python tools/get_scene.py golden-hour-villa`
+1. 모델 받기: `uv run tools/get_scene.py golden-hour-villa`
 2. 손으로 한 번: `bash autopilot/run_daily.sh` (Windows: `powershell -ExecutionPolicy Bypass -File autopilot\run_daily.ps1`)
 3. 렌더 없이 값만 확인: `blender -b scenes/blend/golden-hour-villa.blend -P autopilot/todays_scene.py -- --out out --dry-run`
 4. 매일 등록

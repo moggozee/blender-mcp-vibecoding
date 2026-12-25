@@ -46,6 +46,11 @@ def sha256_of(path):
 def download(url, dest, expected_bytes=None):
     part = dest + ".part"
     have = os.path.getsize(part) if os.path.exists(part) else 0
+    if expected_bytes and have > expected_bytes:  # not our file: start over
+        have = 0
+    if have and have == expected_bytes:  # stopped after the last byte: the sha256 check decides
+        os.replace(part, dest)
+        return
     req = urllib.request.Request(url, headers={"User-Agent": "blender-mcp-vibecoding/1.0"})
     if have:
         req.add_header("Range", "bytes=%d-" % have)
@@ -70,6 +75,8 @@ def download(url, dest, expected_bytes=None):
                     pct = (" %5.1f%%" % (100.0 * done / total)) if total else ""
                     sys.stdout.write("\r  %s / %s%s  %s/s   " % (human(done), human(total) if total else "?", pct, human(speed)))
                     sys.stdout.flush()
+    if total and done < total:
+        raise IOError("the connection stopped at %s of %s. Run the same command again: it goes on from there" % (human(done), human(total)))
     sys.stdout.write("\r  %s downloaded%s\n" % (human(done), " " * 30))
     os.replace(part, dest)
 

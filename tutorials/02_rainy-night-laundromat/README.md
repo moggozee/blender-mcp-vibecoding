@@ -11,7 +11,7 @@
 ## 받기 · 열기
 
 ```bash
-python tools/get_scene.py rainy-night-laundromat
+uv run tools/get_scene.py rainy-night-laundromat
 ```
 
 ## 실습 프롬프트

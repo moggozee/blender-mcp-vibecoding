@@ -11,7 +11,7 @@
 ## 받기 · 열기
 
 ```bash
-python tools/get_scene.py seoul-day-night-rain
+uv run tools/get_scene.py seoul-day-night-rain
 ```
 
 블렌더로 열고 N 키 → MCP for Blender 탭에서 연결을 확인한 뒤 [prompts/00_connect-check.txt](../../prompts/00_connect-check.txt)로 시작하세요.

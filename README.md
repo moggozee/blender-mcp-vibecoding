@@ -67,8 +67,8 @@ uvx mcp-for-blender setup               # 공통: AI 앱 등록 + 블렌더 애�
 그다음 장면 하나를 받아 열면 끝이에요.
 
 ```bash
-python tools/get_scene.py --list
-python tools/get_scene.py golden-hour-villa
+uv run tools/get_scene.py --list
+uv run tools/get_scene.py golden-hour-villa
 ```
 
 ## 튜토리얼
@@ -119,7 +119,7 @@ autopilot/      todays_scene.py, run_daily.sh / .ps1, launchd · 작업 스케�
 2. Install uv (`brew install uv` or `winget install --id=astral-sh.uv -e`), then run `uvx mcp-for-blender setup`.
 3. Restart your AI app, keep Blender open, press N in the 3D view, MCP for Blender tab, check "Connected on port 9876".
 
-Then `python tools/get_scene.py golden-hour-villa` and follow [tutorials/00_golden-hour-villa](tutorials/00_golden-hour-villa/). Each tutorial README has an English summary at the end; English prompts are in `prompts/*.en.txt`.
+Then `uv run tools/get_scene.py golden-hour-villa` and follow [tutorials/00_golden-hour-villa](tutorials/00_golden-hour-villa/). Each tutorial README has an English summary at the end; English prompts are in `prompts/*.en.txt`.
 
 ## CONNECT AI LAB · ELDO & 14 AI 직원
 

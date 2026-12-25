@@ -14,7 +14,7 @@
 ## 1. 모델 받기
 
 ```bash
-python tools/get_scene.py golden-hour-villa
+uv run tools/get_scene.py golden-hour-villa
 ```
 
 `scenes/blend/golden-hour-villa.blend`에 받고 sha256까지 확인해요. 1 GB가 넘으니 시간이 조금 걸려요. 끊기면 같은 명령을 다시 실행하면 이어 받아요.
@@ -44,7 +44,7 @@ AI가 하는 일:
 ## 4. 렌더만 따로 돌리기 (창 없이)
 
 ```bash
-python tools/render_scene.py scenes/blend/golden-hour-villa.blend --frame 144 --percent 50
+uv run tools/render_scene.py scenes/blend/golden-hour-villa.blend --frame 144 --percent 50
 ```
 
 먼저 절반 해상도 한 장으로 시간을 재 보고, 전체 길이를 거세요. GPU 하나에 렌더는 한 번에 하나만.
