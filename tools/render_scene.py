@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Headless render helper: render one frame or a frame range of a .blend without opening the Blender window.
 
-  python tools/render_scene.py scenes/blend/channel-logo-intro.blend --frame 60 --percent 50
-  python tools/render_scene.py scenes/blend/golden-hour-villa.blend --start 1 --end 72 --vertical --samples 32
-  python tools/render_scene.py scene.blend --frame 1 --out renders/test_ --blender "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe"
+  uv run tools/render_scene.py scenes/blend/channel-logo-intro.blend --frame 60 --percent 50
+  uv run tools/render_scene.py scenes/blend/golden-hour-villa.blend --start 1 --end 72 --vertical --samples 32
+  uv run tools/render_scene.py scene.blend --frame 1 --out renders/test_ --blender "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe"
 
 GPU: picks METAL on Apple Silicon, then OPTIX, CUDA, HIP, oneAPI; falls back to CPU.
 Only one render at a time per GPU: this script refuses to start while its lock file exists

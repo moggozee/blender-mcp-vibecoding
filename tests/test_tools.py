@@ -55,6 +55,14 @@ class Tools(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout)
         srv.shutdown()
 
+    def test_the_tools_show_commands_that_run_as_written(self):
+        # a Mac has no `python` command: every command we show starts with uv, like the README
+        shown = {n: subprocess.run([sys.executable, os.path.join(ROOT, "tools", n), *a], capture_output=True, text=True).stdout for n, a in (("get_scene.py", []), ("render_scene.py", ["--help"]))}
+        self.assertIn("uv run tools/get_scene.py <scene-id|all>", shown["get_scene.py"])
+        for n, out in shown.items():
+            with open(os.path.join(ROOT, "tools", n), encoding="utf-8") as f:
+                self.assertNotRegex(out + f.read(), r"\bpython3? tools/", n)
+
     @unittest.skipIf(os.name == "nt", "bash script")
     def test_run_daily_says_what_is_missing_and_encodes_only_this_run(self):
         bin_ = os.path.join(self.dir, "bin"); os.makedirs(bin_)

@@ -3,10 +3,10 @@
 
 Standard library only. Works on macOS, Windows and Linux with Python 3.8+.
 
-  python tools/get_scene.py --list
-  python tools/get_scene.py golden-hour-villa
-  python tools/get_scene.py all --out scenes/blend
-  python tools/get_scene.py channel-logo-intro --base-url http://localhost:8000/
+  uv run tools/get_scene.py --list
+  uv run tools/get_scene.py golden-hour-villa
+  uv run tools/get_scene.py all --out scenes/blend
+  uv run tools/get_scene.py channel-logo-intro --base-url http://localhost:8000/
 
 The default download location is the GitHub Release named in the manifest
 (base_url). Use --base-url or the BMV_BASE_URL environment variable for a mirror.
@@ -100,7 +100,7 @@ def main():
         for s in scenes:
             print("  %-28s %9s  %-12s %s" % (s["id"], human(s["bytes"]), s.get("level", ""), s["title_en"]))
         if not a.scene:
-            print("\nUsage: python tools/get_scene.py <scene-id|all>")
+            print("\nUsage: uv run tools/get_scene.py <scene-id|all>")
         return 0
 
     base = a.base_url or man["base_url"]
